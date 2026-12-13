@@ -1,0 +1,136 @@
+{
+  "roles": [
+    {
+      "id": "data_analyst",
+      "title": "Data Analyst",
+      "category": "Data & Analytics",
+      "min_experience_years": 0,
+      "target_experience_years": 2,
+      "related_titles": ["Business Analyst", "BI Analyst", "Analytics Intern", "Junior Data Analyst", "Operations Analyst"],
+      "description": "We are seeking a Data Analyst to transform raw datasets into actionable business insights. You will write complex SQL queries, clean and analyze data in Python or R, build interactive dashboards in Tableau or Power BI, run A/B tests, and present findings to product and business stakeholders.",
+      "required_skills": ["SQL", "Python", "Microsoft Excel", "Data Visualization", "Data Analysis", "Tableau", "Statistical Modeling", "Data Cleaning"],
+      "preferred_skills": ["Power BI", "Pandas", "A/B Testing", "Google BigQuery", "R", "Communication", "ETL", "Looker"]
+    },
+    {
+      "id": "data_scientist",
+      "title": "Data Scientist",
+      "category": "Data & AI",
+      "min_experience_years": 1,
+      "target_experience_years": 3,
+      "related_titles": ["Applied Scientist", "Quantitative Analyst", "ML Research Intern", "Junior Data Scientist"],
+      "description": "We are looking for a Data Scientist to build predictive models, design experiments, and extract insights from large structured and unstructured datasets. You will apply statistical modeling, machine learning with scikit-learn and XGBoost, feature engineering, and NLP techniques using Python and SQL.",
+      "required_skills": ["Python", "SQL", "Machine Learning", "scikit-learn", "Pandas", "NumPy", "Statistical Modeling", "Feature Engineering", "Data Visualization"],
+      "preferred_skills": ["XGBoost", "Deep Learning", "PyTorch", "Natural Language Processing", "A/B Testing", "Apache Spark", "Git", "MLflow"]
+    },
+    {
+      "id": "ml_engineer",
+      "title": "Machine Learning Engineer",
+      "category": "Data & AI",
+      "min_experience_years": 1,
+      "target_experience_years": 3,
+      "related_titles": ["ML Engineer", "AI Engineer", "Deep Learning Engineer", "MLOps Engineer"],
+      "description": "Join our engineering team as a Machine Learning Engineer to design, train, optimize, and deploy production ML models at scale. Responsibilities include building training pipelines in PyTorch or TensorFlow, serving models behind FastAPI microservices, containerizing with Docker and Kubernetes, and monitoring model drift.",
+      "required_skills": ["Python", "Machine Learning", "Deep Learning", "PyTorch", "scikit-learn", "Docker", "Git", "FastAPI", "MLOps"],
+      "preferred_skills": ["TensorFlow", "Kubernetes", "AWS", "MLflow", "Hugging Face Transformers", "Apache Spark", "CI/CD", "ONNX", "Linux"]
+    },
+    {
+      "id": "ai_llm_engineer",
+      "title": "AI / LLM Engineer",
+      "category": "Data & AI",
+      "min_experience_years": 1,
+      "target_experience_years": 2,
+      "related_titles": ["Generative AI Engineer", "NLP Engineer", "Applied AI Engineer", "AI Developer"],
+      "description": "We are hiring an AI / LLM Engineer to build retrieval-augmented generation (RAG) systems, agentic workflows, and semantic search applications. You will work with Large Language Models, LangChain or LlamaIndex, vector databases, Hugging Face Transformers, spaCy, and FastAPI backends.",
+      "required_skills": ["Python", "Large Language Models", "Generative AI", "Retrieval-Augmented Generation", "Natural Language Processing", "Prompt Engineering", "FastAPI", "Vector Databases"],
+      "preferred_skills": ["LangChain", "Hugging Face Transformers", "PyTorch", "Sentence Transformers", "Pinecone", "ChromaDB", "Docker", "spaCy", "Fine-Tuning"]
+    },
+    {
+      "id": "full_stack_developer",
+      "title": "Full Stack Developer",
+      "category": "Software Engineering",
+      "min_experience_years": 1,
+      "target_experience_years": 3,
+      "related_titles": ["Software Engineer", "Full Stack Engineer", "Web Developer", "Software Developer"],
+      "description": "We need a Full Stack Developer capable of owning features end-to-end across modern React/TypeScript frontends and scalable Node.js or Python REST APIs backed by PostgreSQL. Experience with Docker, automated testing, and cloud deployment is strongly valued.",
+      "required_skills": ["JavaScript", "TypeScript", "React", "Node.js", "REST API", "PostgreSQL", "HTML", "CSS", "Git"],
+      "preferred_skills": ["Next.js", "Python", "FastAPI", "Docker", "Redis", "Tailwind CSS", "Jest", "CI/CD", "AWS"]
+    },
+    {
+      "id": "frontend_developer",
+      "title": "Frontend Developer",
+      "category": "Software Engineering",
+      "min_experience_years": 0,
+      "target_experience_years": 2,
+      "related_titles": ["UI Engineer", "React Developer", "Web Frontend Engineer", "Frontend Engineer"],
+      "description": "We are seeking a Frontend Developer passionate about accessible, responsive, and high-performance web interfaces. You will build reusable components in React and TypeScript, manage client state, style with Tailwind CSS, integrate REST/GraphQL APIs, and write unit and E2E tests.",
+      "required_skills": ["JavaScript", "TypeScript", "React", "HTML", "CSS", "Tailwind CSS", "REST API", "Git"],
+      "preferred_skills": ["Next.js", "Redux", "Jest", "Playwright", "Figma", "GraphQL", "Vite", "Accessibility"]
+    },
+    {
+      "id": "backend_developer",
+      "title": "Backend Developer",
+      "category": "Software Engineering",
+      "min_experience_years": 1,
+      "target_experience_years": 3,
+      "related_titles": ["Backend Engineer", "API Developer", "Python Developer", "Java Developer", "Systems Engineer"],
+      "description": "We are looking for a Backend Developer to design and maintain reliable, low-latency APIs and data-intensive services. You will build microservices in Python, Java, or Go, optimize PostgreSQL and Redis queries, implement authentication with JWT/OAuth, and deploy containerized workloads.",
+      "required_skills": ["Python", "SQL", "PostgreSQL", "REST API", "Docker", "Git", "Linux", "Microservices"],
+      "preferred_skills": ["FastAPI", "Django", "Java", "Spring Boot", "Go", "Redis", "Apache Kafka", "Kubernetes", "AWS", "pytest"]
+    },
+    {
+      "id": "devops_engineer",
+      "title": "DevOps Engineer",
+      "category": "Cloud & Infrastructure",
+      "min_experience_years": 1,
+      "target_experience_years": 3,
+      "related_titles": ["Site Reliability Engineer", "Platform Engineer", "Build & Release Engineer", "Infrastructure Engineer"],
+      "description": "We are hiring a DevOps Engineer to automate deployments, manage Kubernetes clusters, and codify cloud infrastructure. You will build CI/CD pipelines with GitHub Actions or Jenkins, provision AWS resources using Terraform, and maintain observability with Prometheus and Grafana.",
+      "required_skills": ["Docker", "Kubernetes", "AWS", "Terraform", "CI/CD", "Linux", "Bash", "Git", "GitHub Actions"],
+      "preferred_skills": ["Ansible", "Jenkins", "Prometheus", "Grafana", "Python", "Helm", "ArgoCD", "Nginx", "Infrastructure as Code"]
+    },
+    {
+      "id": "cloud_engineer",
+      "title": "Cloud Engineer",
+      "category": "Cloud & Infrastructure",
+      "min_experience_years": 1,
+      "target_experience_years": 3,
+      "related_titles": ["AWS Cloud Engineer", "Cloud Infrastructure Engineer", "Solutions Architect", "Cloud Developer"],
+      "description": "Join our cloud platform team to architect secure, fault-tolerant, and cost-efficient cloud environments on AWS, Azure, or GCP. You will automate networking, IAM policies, serverless functions, and container orchestration using Infrastructure as Code.",
+      "required_skills": ["AWS", "Linux", "Terraform", "Docker", "Kubernetes", "IAM", "Cloud Security", "Python", "Infrastructure as Code"],
+      "preferred_skills": ["Microsoft Azure", "Google Cloud Platform", "AWS Lambda", "Amazon S3", "Amazon EKS", "CI/CD", "Bash", "AWS CloudWatch"]
+    },
+    {
+      "id": "cybersecurity_analyst",
+      "title": "Cybersecurity Analyst",
+      "category": "Security",
+      "min_experience_years": 0,
+      "target_experience_years": 2,
+      "related_titles": ["SOC Analyst", "Information Security Analyst", "Security Engineer", "Penetration Tester"],
+      "description": "We are looking for a Cybersecurity Analyst to monitor threats, triage security alerts in SIEM tools like Splunk, conduct vulnerability assessments, analyze network traffic with Wireshark, and strengthen application and cloud security posture against OWASP risks.",
+      "required_skills": ["Cybersecurity", "Network Security", "SIEM", "Splunk", "Wireshark", "Vulnerability Assessment", "Incident Response", "Linux", "TCP/IP"],
+      "preferred_skills": ["Penetration Testing", "OWASP", "Nmap", "Burp Suite", "Python", "Cloud Security", "IAM", "Threat Modeling", "ISO 27001"]
+    },
+    {
+      "id": "mobile_app_developer",
+      "title": "Mobile App Developer",
+      "category": "Software Engineering",
+      "min_experience_years": 0,
+      "target_experience_years": 2,
+      "related_titles": ["Android Developer", "iOS Developer", "Flutter Developer", "React Native Developer"],
+      "description": "We are seeking a Mobile App Developer to build smooth, offline-capable cross-platform or native mobile applications. You will develop UI screens in Flutter, React Native, Kotlin, or Swift, integrate REST APIs and Firebase services, and ship releases to app stores.",
+      "required_skills": ["Flutter", "Dart", "React Native", "REST API", "Git", "Firebase", "JavaScript"],
+      "preferred_skills": ["Kotlin", "Swift", "TypeScript", "SwiftUI", "Jetpack Compose", "Android Studio", "Xcode", "SQLite", "CI/CD"]
+    },
+    {
+      "id": "data_engineer",
+      "title": "Data Engineer",
+      "category": "Data & Analytics",
+      "min_experience_years": 1,
+      "target_experience_years": 3,
+      "related_titles": ["Analytics Engineer", "ETL Developer", "Big Data Engineer", "Data Platform Engineer"],
+      "description": "We are seeking a Data Engineer to design scalable ETL/ELT pipelines, manage cloud data warehouses, and ensure high data quality. You will write production Python and SQL transformations with dbt and Airflow, process streaming or batch data in Spark/Kafka, and deploy on AWS or GCP.",
+      "required_skills": ["Python", "SQL", "ETL", "Apache Spark", "Apache Airflow", "Data Warehousing", "PostgreSQL", "AWS", "Git"],
+      "preferred_skills": ["dbt", "Snowflake", "Google BigQuery", "Apache Kafka", "Docker", "PySpark", "Terraform", "Data Engineering", "Linux"]
+    }
+  ]
+}

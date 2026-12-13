@@ -1,0 +1,327 @@
+{
+  "resources": {
+    "Python": {
+      "resource_type": "Course + Project",
+      "estimated_time": "3-4 weeks",
+      "difficulty": "Beginner",
+      "title": "Python for Everybody & Automated CLI/API Project",
+      "action_plan": "Master data structures, OOP, and typing; build a REST-backed CLI or data pipeline project."
+    },
+    "SQL": {
+      "resource_type": "Interactive Course + Practice",
+      "estimated_time": "2-3 weeks",
+      "difficulty": "Beginner",
+      "title": "SQLBolt / Mode SQL Analytics Tutorial",
+      "action_plan": "Practice joins, CTEs, window functions, and query optimization on real relational schemas."
+    },
+    "JavaScript": {
+      "resource_type": "Course + Project",
+      "estimated_time": "3-4 weeks",
+      "difficulty": "Beginner",
+      "title": "Modern JavaScript (ES6+) & Async Web Apps",
+      "action_plan": "Focus on closures, async/await, Fetch API, and DOM manipulation by building an interactive app."
+    },
+    "TypeScript": {
+      "resource_type": "Course + Refactoring",
+      "estimated_time": "1-2 weeks",
+      "difficulty": "Intermediate",
+      "title": "TypeScript Handbook & Strict Typing Practice",
+      "action_plan": "Migrate an existing JavaScript/React project to strict TypeScript with interfaces and generics."
+    },
+    "React": {
+      "resource_type": "Course + Portfolio Project",
+      "estimated_time": "3-4 weeks",
+      "difficulty": "Intermediate",
+      "title": "React Official Docs + Full Dashboard Project",
+      "action_plan": "Build a multi-page React app using hooks, state management, routing, and API error handling."
+    },
+    "Next.js": {
+      "resource_type": "Project-Based Tutorial",
+      "estimated_time": "2 weeks",
+      "difficulty": "Intermediate",
+      "title": "Next.js App Router Full-Stack Guide",
+      "action_plan": "Implement SSR/SSG pages, server actions, and authenticated API routes in a deployed Next.js app."
+    },
+    "Node.js": {
+      "resource_type": "Course + API Project",
+      "estimated_time": "2-3 weeks",
+      "difficulty": "Intermediate",
+      "title": "Node.js & Express REST API Architecture",
+      "action_plan": "Build a JWT-authenticated REST backend with validation, logging, and PostgreSQL integration."
+    },
+    "FastAPI": {
+      "resource_type": "Documentation + Microservice",
+      "estimated_time": "1-2 weeks",
+      "difficulty": "Intermediate",
+      "title": "FastAPI Production API & Pydantic Validation",
+      "action_plan": "Wrap an ML model or database CRUD service in FastAPI with OpenAPI docs and pytest tests."
+    },
+    "Django": {
+      "resource_type": "Course + Web App",
+      "estimated_time": "3 weeks",
+      "difficulty": "Intermediate",
+      "title": "Django & Django REST Framework Bootcamp",
+      "action_plan": "Build a multi-user web app with ORM migrations, admin portal, and DRF endpoints."
+    },
+    "PostgreSQL": {
+      "resource_type": "Course + Hands-on Lab",
+      "estimated_time": "2 weeks",
+      "difficulty": "Intermediate",
+      "title": "PostgreSQL Schema Design, Indexing & EXPLAIN",
+      "action_plan": "Design normalized schemas, add B-tree/GIN indexes, and benchmark queries using EXPLAIN ANALYZE."
+    },
+    "Docker": {
+      "resource_type": "Hands-on Workshop + Project",
+      "estimated_time": "1-2 weeks",
+      "difficulty": "Beginner",
+      "title": "Docker & Docker Compose Multi-Container Apps",
+      "action_plan": "Write multi-stage Dockerfiles and orchestrate an app + database stack via docker-compose.yml."
+    },
+    "Kubernetes": {
+      "resource_type": "Course + Certification Prep",
+      "estimated_time": "4-5 weeks",
+      "difficulty": "Advanced",
+      "title": "Kubernetes Fundamentals (Pods, Deployments, Services) / CKA",
+      "action_plan": "Deploy a containerized microservice locally on kind/minikube with readiness probes and Ingress."
+    },
+    "AWS": {
+      "resource_type": "Certification + Cloud Lab",
+      "estimated_time": "4-6 weeks",
+      "difficulty": "Intermediate",
+      "title": "AWS Certified Cloud Practitioner / Solutions Architect Associate",
+      "action_plan": "Deploy a web app using EC2/ECS, S3, RDS, IAM least-privilege roles, and CloudWatch alarms."
+    },
+    "Terraform": {
+      "resource_type": "Hands-on Lab + Project",
+      "estimated_time": "2 weeks",
+      "difficulty": "Intermediate",
+      "title": "HashiCorp Terraform Infrastructure as Code",
+      "action_plan": "Provision VPC, compute, and storage modules with remote state and automated plan/apply workflows."
+    },
+    "CI/CD": {
+      "resource_type": "Hands-on Project",
+      "estimated_time": "1 week",
+      "difficulty": "Beginner",
+      "title": "Automated Testing & Deployment Pipelines",
+      "action_plan": "Set up a pipeline that runs linters, pytest/Jest suites, and builds container images on every PR."
+    },
+    "GitHub Actions": {
+      "resource_type": "Hands-on Project",
+      "estimated_time": "1 week",
+      "difficulty": "Beginner",
+      "title": "GitHub Actions Workflows & Matrix Testing",
+      "action_plan": "Create CI workflows with caching, secret management, and automated release tagging."
+    },
+    "Machine Learning": {
+      "resource_type": "Course + End-to-End Project",
+      "estimated_time": "4-6 weeks",
+      "difficulty": "Intermediate",
+      "title": "Supervised & Unsupervised ML Specialization",
+      "action_plan": "Train, cross-validate, tune, and evaluate classification/regression models on tabular datasets."
+    },
+    "Deep Learning": {
+      "resource_type": "Course + Project",
+      "estimated_time": "4-6 weeks",
+      "difficulty": "Intermediate",
+      "title": "Neural Networks, CNNs & Transformers",
+      "action_plan": "Implement training loops, regularization, and transfer learning on image or text benchmarks."
+    },
+    "PyTorch": {
+      "resource_type": "Documentation + Project",
+      "estimated_time": "3 weeks",
+      "difficulty": "Intermediate",
+      "title": "PyTorch Zero to Mastery: Tensors, Autograd & Training",
+      "action_plan": "Build custom Datasets, DataLoaders, and nn.Module architectures with GPU/CPU evaluation."
+    },
+    "TensorFlow": {
+      "resource_type": "Course + Project",
+      "estimated_time": "3 weeks",
+      "difficulty": "Intermediate",
+      "title": "TensorFlow 2 & Keras Model Building",
+      "action_plan": "Train neural models with tf.data pipelines and export SavedModel artifacts for serving."
+    },
+    "scikit-learn": {
+      "resource_type": "Hands-on Project",
+      "estimated_time": "2 weeks",
+      "difficulty": "Beginner",
+      "title": "scikit-learn Pipelines, ColumnTransformer & GridSearchCV",
+      "action_plan": "Build leak-free preprocessing + modeling pipelines with cross-validated hyperparameter tuning."
+    },
+    "Natural Language Processing": {
+      "resource_type": "Course + Project",
+      "estimated_time": "3-4 weeks",
+      "difficulty": "Intermediate",
+      "title": "Modern NLP with spaCy, TF-IDF & Transformers",
+      "action_plan": "Build an entity extraction, text classification, or semantic document search application."
+    },
+    "Large Language Models": {
+      "resource_type": "Course + Project",
+      "estimated_time": "3 weeks",
+      "difficulty": "Intermediate",
+      "title": "Building LLM Applications & Evaluation",
+      "action_plan": "Build an LLM-powered workflow with structured outputs, guardrails, and offline fallbacks."
+    },
+    "Retrieval-Augmented Generation": {
+      "resource_type": "Hands-on Project",
+      "estimated_time": "2 weeks",
+      "difficulty": "Intermediate",
+      "title": "Production RAG with Chunking, Embeddings & Hybrid Search",
+      "action_plan": "Index PDF documents into a vector store, evaluate retrieval recall, and cite grounded answers."
+    },
+    "MLOps": {
+      "resource_type": "Course + System Project",
+      "estimated_time": "3-4 weeks",
+      "difficulty": "Advanced",
+      "title": "MLOps: Experiment Tracking, Model Registry & Monitoring",
+      "action_plan": "Track runs in MLflow, containerize inference endpoints, and log latency and drift metrics."
+    },
+    "Pandas": {
+      "resource_type": "Hands-on Tutorial",
+      "estimated_time": "1-2 weeks",
+      "difficulty": "Beginner",
+      "title": "Data Manipulation & Aggregation with Pandas",
+      "action_plan": "Perform groupby aggregations, merges, missing-value imputation, and time-series resampling."
+    },
+    "Tableau": {
+      "resource_type": "Course + Portfolio Dashboard",
+      "estimated_time": "2 weeks",
+      "difficulty": "Beginner",
+      "title": "Interactive BI Dashboards in Tableau Public",
+      "action_plan": "Publish 2 executive KPI dashboards with calculated fields, filters, and drill-down stories."
+    },
+    "Power BI": {
+      "resource_type": "Course + Portfolio Dashboard",
+      "estimated_time": "2 weeks",
+      "difficulty": "Beginner",
+      "title": "Power BI Data Modeling & DAX Measures",
+      "action_plan": "Build star-schema data models and interactive financial or product analytics reports."
+    },
+    "Apache Spark": {
+      "resource_type": "Course + Lab",
+      "estimated_time": "3 weeks",
+      "difficulty": "Intermediate",
+      "title": "Distributed Data Processing with PySpark",
+      "action_plan": "Write Spark DataFrame transformations, partitioning logic, and Parquet batch jobs."
+    },
+    "Apache Airflow": {
+      "resource_type": "Hands-on Project",
+      "estimated_time": "2 weeks",
+      "difficulty": "Intermediate",
+      "title": "Orchestrating ETL DAGs with Apache Airflow",
+      "action_plan": "Author idempotent DAGs with retries, sensors, and automated data-quality checks."
+    },
+    "Cybersecurity": {
+      "resource_type": "Course + Certification Prep",
+      "estimated_time": "4 weeks",
+      "difficulty": "Beginner",
+      "title": "CompTIA Security+ / Google Cybersecurity Foundations",
+      "action_plan": "Master CIA triad, threat actors, defense-in-depth, and hands-on lab triage exercises."
+    },
+    "SIEM": {
+      "resource_type": "Hands-on Lab",
+      "estimated_time": "2 weeks",
+      "difficulty": "Intermediate",
+      "title": "SOC Alert Triage & SIEM Log Correlation",
+      "action_plan": "Ingest auth/firewall logs, write detection rules, and investigate simulated brute-force incidents."
+    },
+    "Splunk": {
+      "resource_type": "Course + Lab",
+      "estimated_time": "2 weeks",
+      "difficulty": "Intermediate",
+      "title": "Splunk Search Processing Language (SPL) & Dashboards",
+      "action_plan": "Build threat-hunting SPL queries and real-time security monitoring alerts."
+    },
+    "Wireshark": {
+      "resource_type": "Hands-on Lab",
+      "estimated_time": "1-2 weeks",
+      "difficulty": "Beginner",
+      "title": "Packet Capture Analysis with Wireshark",
+      "action_plan": "Inspect TCP handshakes, DNS anomalies, and HTTP/TLS traffic in PCAP challenge files."
+    },
+    "Flutter": {
+      "resource_type": "Course + Mobile Project",
+      "estimated_time": "3-4 weeks",
+      "difficulty": "Intermediate",
+      "title": "Cross-Platform Mobile Apps with Flutter & Dart",
+      "action_plan": "Build a responsive 3-screen mobile app with state management, local storage, and REST sync."
+    },
+    "React Native": {
+      "resource_type": "Course + Mobile Project",
+      "estimated_time": "3 weeks",
+      "difficulty": "Intermediate",
+      "title": "React Native & Expo Mobile Engineering",
+      "action_plan": "Ship an iOS/Android prototype with navigation, push notifications, and offline caching."
+    },
+    "REST API": {
+      "resource_type": "Course + Project",
+      "estimated_time": "1-2 weeks",
+      "difficulty": "Beginner",
+      "title": "RESTful API Design, Status Codes & OpenAPI",
+      "action_plan": "Design clean resource endpoints with pagination, rate limiting, and integration tests."
+    },
+    "Git": {
+      "resource_type": "Interactive Tutorial",
+      "estimated_time": "3-5 days",
+      "difficulty": "Beginner",
+      "title": "Git Branching, Rebasing & Pull Request Workflows",
+      "action_plan": "Practice feature branching, conflict resolution, and clean commit histories on GitHub."
+    },
+    "Linux": {
+      "resource_type": "Course + CLI Practice",
+      "estimated_time": "2 weeks",
+      "difficulty": "Beginner",
+      "title": "Linux Administration, Permissions, Processes & Shell",
+      "action_plan": "Master systemd, chmod/chown, grep/awk, SSH, and troubleshooting server logs."
+    }
+  },
+  "category_defaults": {
+    "Programming Languages": {
+      "resource_type": "Interactive Course + Coding Practice",
+      "estimated_time": "2-4 weeks",
+      "difficulty": "Beginner to Intermediate",
+      "action_plan": "Learn core syntax, idioms, testing tools, and complete 1 portfolio project using this language."
+    },
+    "Frameworks & Libraries": {
+      "resource_type": "Official Docs + Build-Along Project",
+      "estimated_time": "2-3 weeks",
+      "difficulty": "Intermediate",
+      "action_plan": "Follow the official quickstart, then build and deploy a realistic CRUD or production mini-app."
+    },
+    "Databases": {
+      "resource_type": "Course + Schema Lab",
+      "estimated_time": "1-2 weeks",
+      "difficulty": "Intermediate",
+      "action_plan": "Practice data modeling, indexing, backup/restore, and connecting from an application backend."
+    },
+    "Cloud & DevOps": {
+      "resource_type": "Hands-on Cloud Lab / Certification",
+      "estimated_time": "2-4 weeks",
+      "difficulty": "Intermediate",
+      "action_plan": "Automate a reproducible deployment pipeline in a free-tier cloud sandbox or local container lab."
+    },
+    "Data Science & ML": {
+      "resource_type": "Course + Kaggle/Portfolio Project",
+      "estimated_time": "2-4 weeks",
+      "difficulty": "Intermediate",
+      "action_plan": "Apply the technique end-to-end on a public dataset with clear validation metrics and write-up."
+    },
+    "Security & Networking": {
+      "resource_type": "Security Lab (TryHackMe / Hack The Box)",
+      "estimated_time": "2-3 weeks",
+      "difficulty": "Intermediate",
+      "action_plan": "Complete guided defensive/offensive labs and document remediation steps in a security write-up."
+    },
+    "Tools & Platforms": {
+      "resource_type": "Documentation + Workflow Integration",
+      "estimated_time": "3-7 days",
+      "difficulty": "Beginner",
+      "action_plan": "Integrate this tool directly into your next coding or analytics project workflow."
+    },
+    "Soft Skills": {
+      "resource_type": "Practice + Star-Method Storytelling",
+      "estimated_time": "Ongoing (1-2 weeks focus)",
+      "difficulty": "Beginner",
+      "action_plan": "Demonstrate this competency explicitly via measurable leadership/collaboration bullet points on your resume."
+    }
+  }
+}

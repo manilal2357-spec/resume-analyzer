@@ -1,0 +1,14 @@
+AI / ML Engineer (Entry-Level / Junior)
+We are looking for an AI / ML Engineer to build production NLP, RAG, and predictive machine learning services.
+
+Required Qualifications:
+- Bachelor's or Master's degree in Computer Science, Data Science, or related field (0-2 years of experience).
+- Strong proficiency in Python, SQL, and Git.
+- Hands-on experience with Machine Learning, Deep Learning, PyTorch, and scikit-learn.
+- Experience building Natural Language Processing (NLP), Large Language Models (LLM), or Retrieval-Augmented Generation (RAG) pipelines.
+- Ability to wrap models in REST APIs using FastAPI and containerize services with Docker.
+
+Preferred / Nice to Have:
+- Experience with Hugging Face Transformers, Sentence Transformers, spaCy, or LangChain.
+- Familiarity with vector databases such as Pinecone or ChromaDB.
+- Knowledge of Kubernetes, AWS, CI/CD, and MLflow for MLOps.

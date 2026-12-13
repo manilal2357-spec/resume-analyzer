@@ -1,0 +1,13 @@
+Full Stack Software Engineer
+Join our product engineering team to build fast, accessible web applications and scalable backend APIs.
+
+Must Have (Required):
+- 1-3 years of experience building web applications with JavaScript, TypeScript, and React.
+- Strong backend development skills with Node.js, Express.js, or Python (FastAPI / Django).
+- Solid understanding of HTML, CSS, REST APIs, and relational databases like PostgreSQL.
+- Proficient with Git and collaborative code reviews.
+
+Bonus / Preferred Skills:
+- Experience with Next.js, Tailwind CSS, and Redis.
+- Containerization and cloud experience with Docker, AWS, and GitHub Actions CI/CD.
+- Automated testing experience using Jest, Playwright, or pytest.
